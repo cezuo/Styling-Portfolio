@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Classy Vogue';
+  src: url('./assets/fonts/Classyvogueregular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('geist/fonts/geist-sans/Geist-Variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Billa Mount';
+  src: url('./assets/fonts/BillaMount-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #111111;
+  --paper: #ffffff;
+  --soft: #f5f5f2;
+  --line: #e4e4e1;
+  --muted-ink: #6f6f6b;
+  --coral: #ff1717;
+  --red: #ff1717;
+  --pink: #ffe3df;
+  --sage: #e5e9e2;
+  --font-sans: 'Classy Vogue', Georgia, serif;
+  --font-display: 'Classy Vogue', Georgia, serif;
+  --font-label: 'Classy Vogue', Georgia, serif;
+  --font-brand: 'Billa Mount', 'Classy Vogue', Georgia, serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+a,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--red);
+  color: var(--paper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
